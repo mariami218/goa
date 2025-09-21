@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="ka">
+<head>
+  <meta charset="UTF-8">
+  <title>Flexbox ამოცანები</title>
+</head>
+<body style="font-family: Arial, sans-serif;">
+
+  <!-- ამოცანა 1 -->
+  <h2>ამოცანა 1  სამი ბლოკი ჰორიზონტალურად ცენტრში</h2>
+  <div style="display: flex; justify-content: center; gap: 10px; background: #eee; padding: 20px;">
+    <div style="background: lightblue; width: 60px; height: 60px;">1</div>
+    <div style="background: lightgreen; width: 60px; height: 60px;">2</div>
+    <div style="background: lightcoral; width: 60px; height: 60px;">3</div>
+  </div>
+
+  <!-- ამოცანა 2 -->
+  <h2>ამოცანა 2  სამი ბლოკი ვერტიკალურად ეკრანის შუაში</h2>
+  <div style="display: flex; flex-direction: column; justify-content: center; align-items: center; height: 300px; background: #eee; margin-bottom: 20px;">
+    <div style="background: lightblue; width: 60px; height: 60px;">1</div>
+    <div style="background: lightgreen; width: 60px; height: 60px;">2</div>
+    <div style="background: lightcoral; width: 60px; height: 60px;">3</div>
+  </div>
+
+  <!-- ამოცანა 3 -->
+  <h2>ამოცანა 3  ხუთი ბლოკი: პირველი ზემოთ, ბოლო ქვემოთ, დანარჩენები ცენტრში</h2>
+  <div style="display: flex; flex-direction: column; justify-content: space-between; height: 400px; background: #eee; padding: 10px;">
+    <div style="background: lightblue; width: 60px; height: 60px;">1</div>
+
+    <div style="display: flex; flex-direction: column; justify-content: center; align-items: center; flex-grow: 1; gap: 10px;">
+      <div style="background: lightgreen; width: 60px; height: 60px;">2</div>
+      <div style="background: lightcoral; width: 60px; height: 60px;">3</div>
+      <div style="background: lightpink; width: 60px; height: 60px;">4</div>
+    </div>
+
+    <div style="background: orange; width: 60px; height: 60px;">5</div>
+  </div>
+
+  <!-- ამოცანა 4 -->
+  <h2>ამოცანა 4  Header (ლოგო მარცხნივ, მენიუ ცენტრში, სერჩი მარჯვნივ)</h2>
+  <header style="display: flex; justify-content: space-between; align-items: center; background: #333; color: white; padding: 10px 20px;">
+    <div style="font-weight: bold;">LOGO</div>
+    
+    <nav style="flex: 1; text-align: center;">
+      <a href="#" style="margin: 0 10px; color: white; text-decoration: none;">მთავარი</a>
+      <a href="#" style="margin: 0 10px; color: white; text-decoration: none;">ჩვენ შესახებ</a>
+      <a href="#" style="margin: 0 10px; color: white; text-decoration: none;">კონტაქტი</a>
+    </nav>
+
+    <div>
+      <input type="text" placeholder="ძებნა..." style="padding: 5px;">
+    </div>
+  </header>
+
+  <!-- ამოცანა 5 -->
+  <h2>ამოცანა 5  ღილაკების პანელი, თანაბარი ზომით</h2>
+  <div style="display: flex; justify-content: center; gap: 10px; padding: 20px; background: #eee;">
+    <button style="flex: 1; padding: 15px;">Home</button>
+    <button style="flex: 1; padding: 15px;">About</button>
+    <button style="flex: 1; padding: 15px;">Services</button>
+    <button style="flex: 1; padding: 15px;">Contact</button>
+  </div>
+
+</body>
+</html>

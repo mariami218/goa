@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="ka">
+<head>
+  <meta charset="UTF-8">
+  <title>Level 41 - Positions</title>
+  <style>
+    /* 
+      1) პოზიციების ახსნა:
+
+      position: static;
+      -> ნაგულისხმევი პოზიციაა. ელემენტები დგანან ერთმანეთის ქვევით,
+         ჩვეულებრივი დოკუმენტის ნაკადში.
+
+      position: relative;
+      -> ელემენტი რჩება ნაკადში თავის ადგილზე,
+         მაგრამ შეგვიძლია გადავაადგილოთ (top, left, right, bottom).
+         სხვა ელემენტები მაინც ისე რჩებიან, თითქოს არაფერი შეცვლილა.
+
+      position: absolute;
+      -> ელემენტი ამოვარდება ჩვეულებრივი ნაკადიდან.
+         მისი პოზიცია ითვლება უახლოესი "position: relative;" ან სხვა
+         არასტატიკური მშობლისგან.
+    */
+
+    /* საერთო სტილი კვადრატებისთვის */
+    .box {
+      width: 100px;
+      height: 100px;
+      margin: 5px;
+      color: white;
+      font-weight: bold;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    /* ფერები */
+    .red { background: crimson; }
+    .green { background: seagreen; }
+    .blue { background: royalblue; }
+
+    /* 4) მეორე კვადრატი relative */
+    .relative-move {
+      position: relative;
+      top: 20px;   /* 20px ქვემოთ */
+      left: 30px;  /* 30px მარჯვნივ */
+    }
+
+    /* 5) კონტეინერი და პატარა absolute */
+    .container {
+      width: 300px;
+      height: 300px;
+      background: lightgray;
+      margin-top: 30px;
+      position: relative; /* აუცილებელია, რომ შიგნით absolute იმუშაოს */
+    }
+
+    .small {
+      width: 80px;
+      height: 80px;
+      background: tomato;
+      position: absolute; /* კონტეინერის მიმართ დაითვლება */
+      top: 10px;
+      right: 10px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      color: white;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+
+  <h2>სამი static კვადრატი</h2>
+  <!--
+    აქ ყველა box არის position: static (ნაგულისხმევი).
+    ამიტომ ჩვეულებრივ დგანან ერთმანეთის ქვეშ.
+  -->
+  <div class="box red">1</div>
+  <div class="box green">2</div>
+  <div class="box blue">3</div>
+
+  <h2>მეორე relative</h2>
+  <!--
+    აქ მეორე კვადრატი მივეცით relative და გადავწიეთ
+    20px ქვემოთ და 30px მარჯვნივ.
+    თუმცა, სხვა ელემენტები (1 და 3) მაინც ისე რჩებიან,
+    თითქოს 2 თავის ადგილზეა.
+  -->
+  <div class="box red">1</div>
+  <div class="box green relative-move">2</div>
+  <div class="box blue">3</div>
+
+  <h2> absolute პატარა კვადრატი</h2>
+  <!--
+    კონტეინერს მივეცით position: relative.
+    შიგნით პატარა კვადრატი არის absolute.
+    ამიტომ მისი პოზიცია ითვლება კონტეინერის შიგნით.
+    top: 10px; right: 10px; -> ეს ნიშნავს რომ ზედა-მარჯვენა კუთხეში ჩაჯდება.
+  -->
+  <div class="container">
+    <div class="small">ABS</div>
+  </div>
+
+</body>
+</html>

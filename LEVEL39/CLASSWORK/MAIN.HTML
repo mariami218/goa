@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="ka">
+<head>
+<meta charset="UTF-8">
+<title>CSS საკუთარი მაგალითი</title>
+<style>
+/* 1) Margin და Padding ახსნა */
+/* 
+   Margin – ეს არის სივრცე ელემენტის გარშემო, რომ სხვა ელემენტებს მისგან მოშორება ჰქონდეთ.
+   Padding – ეს არის შიდა სივრცე, ელემენტის კონტენტის და საზღვრის (border) შორის.
+*/
+.my-box {
+    background-color: #a0d8f1; /* ფონი უფრო ადვილად თვალსაჩინო */
+    margin: 25px;  /* ელემენტის გარშემო სივრცე */
+    padding: 20px; /* შიდა სივრცე ტექსტსა და საზღვარს შორის */
+}
+
+/* 2) display: inline ახსნა */
+/*
+   Inline ელემენტები ერთ ხაზზე იდგებიან და არ იწყებენ ახალ სტრიქონს.
+   მაგალითად, <span> ან <a> ელემენტები.
+*/
+.my-inline {
+    display: inline;
+    background-color: #b3f7c0;
+    margin: 0 5px; /* ჰორიზონტალური სივრცე ემატება, ვერტიკალური ზოგჯერ არა */
+    padding: 5px;
+}
+
+/* 3) display: block ახსნა */
+/*
+   Block ელემენტები ყოველთვის ახალ ხაზზე არიან და სიგანე შეგიძლიათ მიანიჭოთ.
+   მაგალითად, <div> ან <p> ელემენტები.
+*/
+.my-block {
+    display: block;
+    background-color: #f7a3a3;
+    width: 250px;
+    height: 60px;
+    margin: 10px 0; /* ზედა და ქვედა სივრცე */
+    padding: 10px;
+}
+</style>
+</head>
+<body>
+
+<!-- 1) Margin და Padding მაგალითი -->
+<div class="my-box">
+    ეს ელემენტისთვის გვაქვს შიდა და გარე სივრცე (padding & margin)
+</div>
+
+<!-- 2) display: inline მაგალითი -->
+<span class="my-inline">Inline 1</span>
+<span class="my-inline">Inline 2</span>
+<span class="my-inline">Inline 3</span>
+
+<!-- 3) display: block მაგალითი -->
+<div class="my-block">Block ელემენტი 1</div>
+<div class="my-block">Block ელემენტი 2</div>
+
+</body>
+</html>

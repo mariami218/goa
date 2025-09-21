@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="ka">
+<head>
+  <meta charset="UTF-8">
+  <title>Flex Example Pastel</title>
+  <style>
+    body {
+      font-family: "Segoe UI", sans-serif;
+      background: #fffbea;
+      color: #333;
+      padding: 30px;
+    }
+
+    h2 {
+      color: #444;
+      margin-bottom: 10px;
+    }
+
+    .container {
+      display: flex;
+      border: 2px solid #f7d794;
+      border-radius: 15px;
+      width: 400px;
+      height: 180px;
+      margin-bottom: 40px;
+      background: #fff9d9; /* ღია პასტელური ყვითელი */
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      padding: 10px;
+    }
+
+    .item {
+      background: #ffd6e0; /* ღია ვარდისფერი */
+      border: 1px solid #f8a5c2;
+      border-radius: 10px;
+      padding: 25px;
+      margin: 8px;
+      text-align: center;
+      font-weight: bold;
+      font-size: 18px;
+      flex: 1;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .item:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 6px 12px rgba(0,0,0,0.15);
+    }
+
+    /* 1) ჰორიზონტალური */
+    .row {
+      flex-direction: row;
+    }
+
+    /* 2) ვერტიკალური */
+    .column {
+      flex-direction: column;
+      height: 320px; /* 🔥 სიმაღლე გაზარდე ვერტიკალურზე */
+    }
+
+    /* 3) ცენტრში */
+    .center {
+      justify-content: center;
+      align-items: center;
+    }
+  </style>
+</head>
+<body>
+  <h2>ჰორიზონტალური</h2>
+  <div class="container row">
+    <div class="item">1</div>
+    <div class="item">2</div>
+    <div class="item">3</div>
+  </div>
+
+  <h2>ვერტიკალური</h2>
+  <div class="container column">
+    <div class="item">1</div>
+    <div class="item">2</div>
+    <div class="item">3</div>
+  </div>
+
+  <h2>ცენტრში</h2>
+  <div class="container center">
+    <div class="item">1</div>
+    <div class="item">2</div>
+    <div class="item">3</div>
+  </div>
+</body>
+</html>
