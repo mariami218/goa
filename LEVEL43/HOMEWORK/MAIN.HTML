@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="ka">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CSS Assignment — Grouping selectors და font-ები</title>
+  <style>
+    /* ------------------------------------------------------------
+      1) Grouping selectors — კომენტარები:
+      Grouping selectors საშუალებას გვაძლევს ერთნაირი სტილი დავახმაროთ
+      რამდენიმე სელექტორს ერთდროულად. სელექტორები ერთმანეთისგან
+      იფყობა მძიმით (,) და შემდეგ ქვესა { ... } სადაც ვწერთ წესებს.
+      მაგალითი: h1, h2, p { color: red; }
+    -------------------------------------------------------------*/
+
+    /* Grouping selectors-ს სინტაქსი (მაგალითი) */
+    h1, h2 {
+      /* ამ ორი ელემენტის ერთნაირი font-size ხდება */
+      font-size: 36px;
+    }
+
+    /* ------------------------------------------------------------
+      3) font თვისებების კომენტარები:
+      font-family → განსაზღვრავს შრიფტს (უნდა იყოს "სახელი", რეზერვი).
+      font-size   → განსაზღვრავს ტექსტის ზომას (px, em, rem, %).
+      font-weight → განსაზღვრავს ტექსტის სისქეს (normal, bold ან 100–900).
+      font-style  → განსაზღვრავს ტექსტის სტილს (normal, italic, oblique).
+    -------------------------------------------------------------*/
+
+    /* სხვადასხვა p ტეგისთვის განსხვავებული font-family და font-size */
+    p.one {
+      font-family: Arial, sans-serif;
+      font-size: 16px;
+    }
+    p.two {
+      font-family: "Times New Roman", serif;
+      font-size: 20px;
+    }
+    p.three {
+      font-family: "Courier New", monospace;
+      font-size: 24px;
+    }
+    p.four {
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 18px;
+    }
+
+    /* ------------------------------------------------------------
+      5) h1 და h2 — ერთნაირი ზომა Grouping selector-ით:
+      აქ ზუსტად ვაკეთებ grouping selectors-ით ერთნაირ ზომას,
+      შემდეგ h1-ს ვაძლევ bold (font-weight ციფრული 700) და
+      h2-ს italic (font-style: italic) და font-weight = 400.
+    -------------------------------------------------------------*/
+    h1, h2 {
+      font-size: 32px; /* ერთნაირი ზომა */
+    }
+
+    /* h1 — bold მაგალით ციფრულით */
+    h1 {
+      font-weight: 700; /* შესაძლებელია 100, 400, 700, 900 — როგორც მაგალითი */
+      /* დამატებითი: შეიძლება ასევე დაწეროთ 'bold' */
+    }
+
+    /* h2 — italic და სხვა სისქე */
+    h2 {
+      font-style: italic;
+      font-weight: 400; /* ნორმალური სისქე ციფრობით */
+    }
+
+    /* კიდევ მაგალითები font-weight ციფრებით */
+    .weight-example { margin-top: 0.5rem; }
+    .w100 { font-weight: 100; }
+    .w400 { font-weight: 400; }
+    .w700 { font-weight: 700; }
+    .w900 { font-weight: 900; }
+
+    /* ------------------------------------------------------------
+      6) position: fixed — კომენტარი:
+      position: fixed აჩენს ელემენტს, რომელიც ფიქსირდება viewport-ზე
+      (ბრაუზერის ფანჯარაზე) და არ შეიცვლის მდებარეობას სკროლით.
+      მდებარეობა კონტროლდება top/right/bottom/left-ით.
+    -------------------------------------------------------------*/
+
+    /* ნაოტიფიკაციად fixed ელემენტი ქვედა-მარჯვენა კუთხეში */
+    .fixed-demo {
+      position: fixed;
+      right: 16px;
+      bottom: 16px;
+      padding: 10px 14px;
+      background: rgba(0,0,0,0.8);
+      color: white;
+      border-radius: 6px;
+      font-size: 14px;
+    }
+
+    /* 7) fixed-ის თვისებები ჩამონათვალი (CSS კომენტარად):
+     - ფიქსირდება ეკრანის (viewport) მიმართ და არ მოძრაობს scroll-ის დროს.
+     - მდებარეობა განისაზღვრება top/right/bottom/left ცვლადებით.
+     - არ არის დამოკიდებული მშობელ ელემენტზე.
+     - შეიძლება გადაფაროს სხვა ელემენტები (z-index-ით რეგულირდება).
+     - გამოყენება: navbar-ები, back-to-top ღილაკები, შეტყობინებები.
+    */
+  </style>
+</head>
+<body>
+  <!-- HTML ნაწილი: მრავალი <p>, h1 და h2, და fixed ელემენტის დემო -->
+  <h1>ეს არის H1 — ერთნაირი ზომა H2-თან</h1>
+  <h2>ეს არის H2 — italic და იგივე ზომა H1-თან</h2>
+
+  <p class="one">პარაგრაფი 1 — Arial, 16px.</p>
+  <p class="two">პარაგრაფი 2 — Times New Roman, 20px.</p>
+  <p class="three">პარაგრაფი 3 — Courier New, 24px.</p>
+  <p class="four">პარაგრაფი 4 — Georgia, 18px.</p>
+
+  <p class="weight-example w100">font-weight: 100 — ძალიან თხელი</p>
+  <p class="weight-example w400">font-weight: 400 — ნორმალური</p>
+  <p class="weight-example w700">font-weight: 700 — bold-ish</p>
+  <p class="weight-example w900">font-weight: 900 — ძალიან მძიმე</p>
+
+  <!-- fixed ელემენტი -->
+  <div class="fixed-demo" role="note" aria-label="ფიქსირებული დემო">
+    ეს ფიქსირებულია (position: fixed) — არ იმოძრავებს სკროლზე.
+  </div>
+
+</body>
+</html>

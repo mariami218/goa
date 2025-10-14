@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="ka">
+<head>
+  <meta charset="UTF-8">
+  <title>Transform მაგალითები</title>
+  <style>
+    /* 
+    1) transform — გამოიყენება ელემენტების გადაადგილების, გადიდების, 
+       გადატრიალების და სხვა ვიზუალური ტრანსფორმაციისთვის. 
+       იგი ცვლის ელემენტის ფორმასა და პოზიციას გვერდზე.
+    */
+
+    /* 
+    2) transform-ის ძირითადი მნიშვნელობები:
+       translate(x, y) — გადაადგილებს ელემენტს X და Y ღერძებზე.
+       scale(x, y) — ზრდის ან ამცირებს ელემენტის ზომას.
+       rotate(deg) — ატრიალებს ელემენტს გრადუსებით.
+       skew(x, y) — კეცავს ელემენტს (დახრილობას აძლევს).
+    */
+
+    .box {
+      width: 100px;
+      height: 100px;
+      background-color: lightblue;
+      border: 2px solid black;
+      margin: 20px;
+      text-align: center;
+      line-height: 100px;
+      font-weight: bold;
+    }
+
+    /* 4) გადაადგილება X ღერძზე 100px და Y ღერძზე 200px */
+    .moveXY {
+      transform: translate(100px, 200px);
+    }
+
+    /* 5) გადაადგილება მხოლოდ X ღერძზე 400px */
+    .moveX {
+      transform: translateX(400px);
+    }
+
+    /* 6) ელემენტის გადიდება 4-ჯერ */
+    .scale4 {
+      transform: scale(4);
+    }
+
+    /* 
+    7) ელემენტის ამოტრიალება საათის ისრის საწინააღმდეგოდ:
+       გამოიყენება rotate(-კუთხე);
+       ნიშანი "-" ნიშნავს საწინააღმდეგო მიმართულებას.
+    */
+
+    /* 8) ამოტრიალება საათის ისრის საწინააღმდეგოდ 50 გრადუსით */
+    .rotateLeft {
+      transform: rotate(-50deg);
+    }
+
+    /* 9) ამოტრიალება საათის ისრის მიმართულებით 100 გრადუსით */
+    .rotateRight {
+      transform: rotate(100deg);
+    }
+
+    /* 
+    10) ელემენტის კომბინირებული ტრანსფორმაცია:
+        გადაადგილება 50px-ით ჰორიზონტალურად და 100px-ით ვერტიკალურად,
+        გაზრდა 3-ჯერ და დატრიალება 120 გრადუსით.
+    */
+    .combo {
+      transform: translate(50px, 100px) scale(3) rotate(120deg);
+    }
+  </style>
+</head>
+<body>
+
+  <h2> გადაადგილება X=100px, Y=200px</h2>
+  <div class="box moveXY">moveXY</div>
+
+  <h2> გადაადგილება მხოლოდ X=400px</h2>
+  <div class="box moveX">moveX</div>
+
+  <h2> გადიდება 4-ჯერ</h2>
+  <div class="box scale4">scale(4)</div>
+
+  <h2> ამოტრიალება საათის საწინააღმდეგოდ 50°</h2>
+  <div class="box rotateLeft">rotate(-50deg)</div>
+
+  <h2> ამოტრიალება საათის მიმართულებით 100°</h2>
+  <div class="box rotateRight">rotate(100deg)</div>
+
+  <h2> კომბინირებული transform</h2>
+  <div class="box combo">combo</div>
+
+</body>
+</html>

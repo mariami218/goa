@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Profile Card</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    body {
+      background-color: #141414;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+
+    .card {
+      background-color: #1f1f1f;
+      padding: 30px;
+      border-radius: 15px;
+      text-align: center;
+      width: 300px;
+    }
+
+    .card img.profile {
+      width: 80px;
+      height: 80px;
+      border-radius: 50%;
+      object-fit: cover;
+      margin-bottom: 15px;
+    }
+
+    .card h2 {
+      color: #fff;
+      font-size: 20px;
+      margin-bottom: 5px;
+    }
+
+    .card p.location {
+      color: #a3ff00;
+      font-size: 14px;
+      margin-bottom: 15px;
+    }
+
+    .card p.bio {
+      color: #ccc;
+      font-size: 13px;
+      margin-bottom: 20px;
+    }
+
+    .card button {
+      display: block;
+      width: 100%;
+      background-color: #333;
+      border: none;
+      color: #fff;
+      padding: 12px;
+      border-radius: 8px;
+      margin: 8px 0;
+      cursor: pointer;
+      font-size: 14px;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+
+    .card button:hover {
+      background-color: #444;
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <!-- Profile Image -->
+    <img class="profile" src="https://softr-assets-eu-cdn.s3.eu-central-1.amazonaws.com/assets/blocks/list/good-faces-xmSWVeGEnJw-unsplash.jpg" alt="Profile Picture">
+
+    <h2>Jessica Randall</h2>
+    <p class="location">London, United Kingdom</p>
+    <p class="bio">"Front-end developer and avid reader."</p>
+
+    <!-- Buttons -->
+    <button>GitHub</button>
+    <button>Frontend Mentor</button>
+    <button>LinkedIn</button>
+    <button>Twitter</button>
+    <button>Instagram</button>
+  </div>
+</body>
+</html>

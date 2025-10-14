@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="ka">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CSS Assignment — Grouping selectors და font-ები</title>
+  <style>
+    /* ------------------------------------------------------------
+      Grouping selectors — კომენტარები:
+      Grouping selectors საშუალებას გვაძლევს ერთნაირი სტილი დავახმაროთ
+      რამდენიმე სელექტორს ერთდროულად. სელექტორები ერთმანეთისგან
+      იფყობა მძიმით (,) და შემდეგ ქვესა { ... } სადაც ვწერთ წესებს.
+      მაგალითი: h1, h2, p { color: red; }
+    -------------------------------------------------------------*/
+
+    h1, h2 {
+      font-size: 36px;
+    }
+
+    /* font თვისებების კომენტარები */
+    /* font-family → შრიფტი */
+    /* font-size → ზომა */
+    /* font-weight → სისქე */
+    /* font-style → სტილი */
+
+    /* ------------------------------------------------------------
+       1) 5 მაგალითი font-size-ზე
+    -------------------------------------------------------------*/
+    .fs12 { font-size: 12px; }
+    .fs16 { font-size: 16px; }
+    .fs20 { font-size: 20px; }
+    .fs24 { font-size: 24px; }
+    .fs32 { font-size: 32px; }
+
+    /* ------------------------------------------------------------
+       2) 5 მაგალითი font-weight-ზე
+    -------------------------------------------------------------*/
+    .fw100 { font-weight: 100; }
+    .fw300 { font-weight: 300; }
+    .fw400 { font-weight: 400; }
+    .fw700 { font-weight: 700; }
+    .fw900 { font-weight: 900; }
+
+    /* ------------------------------------------------------------
+       3) 5 მაგალითი font-family-ზე
+    -------------------------------------------------------------*/
+    .ff-arial { font-family: Arial, sans-serif; }
+    .ff-times { font-family: "Times New Roman", serif; }
+    .ff-courier { font-family: "Courier New", monospace; }
+    .ff-georgia { font-family: Georgia, serif; }
+    .ff-verdana { font-family: Verdana, sans-serif; }
+
+    h1, h2 {
+      font-size: 32px;
+    }
+
+    h1 { font-weight: 700; }
+    h2 { font-style: italic; font-weight: 400; }
+
+    .fixed-demo {
+      position: fixed;
+      right: 16px;
+      bottom: 16px;
+      padding: 10px 14px;
+      background: rgba(0,0,0,0.8);
+      color: white;
+      border-radius: 6px;
+      font-size: 14px;
+    }
+  </style>
+</head>
+<body>
+  <h1>ეს არის H1 — ერთნაირი ზომა H2-თან</h1>
+  <h2>ეს არის H2 — italic და იგივე ზომა H1-თან</h2>
+
+  <!-- 5 მაგალითი font-size-ზე -->
+  <p class="fs12">font-size: 12px</p>
+  <p class="fs16">font-size: 16px</p>
+  <p class="fs20">font-size: 20px</p>
+  <p class="fs24">font-size: 24px</p>
+  <p class="fs32">font-size: 32px</p>
+
+  <!-- 5 მაგალითი font-weight-ზე -->
+  <p class="fw100">font-weight: 100 (thin)</p>
+  <p class="fw300">font-weight: 300 (light)</p>
+  <p class="fw400">font-weight: 400 (normal)</p>
+  <p class="fw700">font-weight: 700 (bold)</p>
+  <p class="fw900">font-weight: 900 (black)</p>
+
+  <!-- 5 მაგალითი font-family-ზე -->
+  <p class="ff-arial">Arial, sans-serif</p>
+  <p class="ff-times">Times New Roman, serif</p>
+  <p class="ff-courier">Courier New, monospace</p>
+  <p class="ff-georgia">Georgia, serif</p>
+  <p class="ff-verdana">Verdana, sans-serif</p>
+
+  <div class="fixed-demo" role="note" aria-label="ფიქსირებული დემო">
+    ეს ფიქსირებულია (position: fixed) — არ იმოძრავებს სკროლზე.
+  </div>
+</body>
+</html>

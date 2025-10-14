@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="ka">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Overflow დავალებები</title>
+<style>
+  /* 
+  ===============================
+  1) ახსნა — რა არის overflow
+  ===============================
+  overflow — ეს არის CSS თვისება, 
+  რომელიც წყვეტს, რა მოხდეს მაშინ,
+  როცა ბლოკის შიგთავსი ვერ ეტევა მის ზომაში.
+
+  მნიშვნელობები:
+  visible — შიგთავსი გადმოიღვრება ბლოკიდან
+  hidden  — ზედმეტი შიგთავსი იჭრება
+  scroll  — სქროლბარი ყოველთვის ჩანს
+  auto    — სქროლბარი ჩნდება მხოლოდ როცა საჭიროა
+  */
+
+  /* საერთო სტილი */
+  body {
+    font-family: sans-serif;
+    padding: 20px;
+  }
+
+  .example {
+    border: 2px solid #333;
+    margin-bottom: 40px;
+    padding: 10px;
+  }
+
+  /* 2) overflow: scroll; მაგალითი */
+  .scroll-example {
+    width: 300px;
+    height: 150px;
+    overflow: scroll; /* სქროლბარი ყოველთვის გამოჩნდება */
+  }
+
+  /* 3) ერთი დიდი ფოტო div-ში */
+  .photo-box {
+    width: 300px;
+    height: 200px;
+    border: 2px solid #333;
+    overflow: scroll; /* რომ სურათის გადასული ნაწილი დავინახოთ */
+  }
+
+  .photo-box img {
+    width: 600px; /* ფოტო განზრახ დიდია */
+  }
+
+  /* 4) შიდა div რომელიც გადაცდება ზღვარს */
+  .parent {
+    width: 300px;
+    height: 200px;
+    border: 2px solid #333;
+    overflow: scroll; /* scrollbar გამოჩნდება */
+  }
+
+  .child {
+    width: 500px;  /* განზრახ უფრო დიდია */
+    height: 300px;
+    background-color: lightblue;
+  }
+</style>
+</head>
+<body>
+
+<h1>Overflow — დავალებები</h1>
+
+<!-- 1) ახსნა კომენტარით გაკეთებულია CSS-ში -->
+
+<!-- 2) overflow: scroll; მაგალითი -->
+<div class="example">
+  <h2> overflow: scroll; მაგალითი</h2>
+  <div class="scroll-example">
+    ეს არის პატარა ბლოკი, სადაც ტექსტი ბევრია, ამიტომ ჩნდება სქროლბარი.
+    Lorem ipsum dolor sit amet, consectetur adipiscing elit. 
+    Integer nec odio. Praesent libero. Sed cursus ante dapibus diam.
+    Sed nisi. Nulla quis sem at nibh elementum imperdiet.
+  </div>
+</div>
+
+<!-- 3) div ერთი დიდი ფოტოთი -->
+<div class="example">
+  <h2> დიდი ფოტო div-ში</h2>
+  <div class="photo-box">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRnhsI4BGxPsrlj_hFIP_3zqfoYx05L2m1njRrG_ylUH-UfnhqDjyiqW94apemJ1GVs8IE&usqp=CAU" alt="დიდი ფოტო">
+  </div>
+</div>
+
+<!-- 4) div შიგნით სხვა div-ით, რომელიც გადაცდება -->
+<div class="example">
+  <h2>შიდა div, რომელიც ზღვარს სცდება</h2>
+  <div class="parent">
+    <div class="child">
+      ეს არის შიდა div, რომელიც უფრო დიდია და ამიტომ საჭიროა scrollbar.
+    </div>
+  </div>
+</div>
+
+</body>
+</html>
